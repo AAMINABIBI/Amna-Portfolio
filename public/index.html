@@ -825,5 +825,22 @@
   draw();
 </script>
 
+
+  <!-- n8n chatbot start -->
+<link href="https://cdn.jsdelivr.net/npm/@n8n/chat@0.50.0/dist/style.css" rel="stylesheet" />
+<style>:root { --chat--toggle--size: 52px; }</style>
+<script type="module">
+  import { createChat } from 'https://cdn.jsdelivr.net/npm/@n8n/chat@0.50.0/dist/chat.bundle.es.js';
+  createChat({
+    webhookUrl: 'https://vvfn.app.n8n.cloud/webhook/70fc5c0d-b2e2-4448-b66c-d6d6c3678cf1/chat',
+    mode: 'window',
+    showWelcomeScreen: false,
+    initialMessages: ['Hi! Ask me about my education, skills, projects or experience.'],
+    i18n: { en: { title: 'Ask me anything', subtitle: 'My AI assistant', footer: '', getStarted: 'New chat', inputPlaceholder: 'Ask about my projects, skills...' } },
+  });
+</script>
+<!-- n8n chatbot end -->
+
+  
 </body>
 </html>
